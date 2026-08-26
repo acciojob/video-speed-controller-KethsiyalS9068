@@ -1,2 +1,74 @@
 
 /* Your CSS Code here. */
+html {
+    box-sizing: border-box;
+    background: #eeeeee;
+    font-family: Arial, sans-serif;
+}
+
+*,
+*:before,
+*:after {
+    box-sizing: inherit;
+}
+
+body {
+    margin: 0;
+    padding: 30px;
+}
+
+.wrapper {
+    max-width: 765px;
+    margin: 0 auto;
+}
+
+video {
+    width: 100%;
+    display: block;
+}
+
+.player {
+    max-width: 765px;
+    display: flex;
+    flex-wrap: wrap;
+    background: #222;
+    padding: 10px;
+}
+
+.player > * {
+    margin: 0 5px;
+}
+
+.player__button {
+    background: none;
+    border: 0;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.progress {
+    width: 100%;
+    height: 10px;
+    background: #555;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+
+.progress__filled {
+    width: 0%;
+    height: 100%;
+    background: #ffc600;
+}
+
+.volume,
+.playbackRate {
+    width: 100px;
+}
+
+.skip {
+    background: #ffc600;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+}
